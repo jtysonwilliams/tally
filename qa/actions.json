@@ -2,7 +2,7 @@
   "$comment": "Action-coverage registry (Uplevel-3 T3). Every user-facing action mapped to its proof: tier2-assert (a qa/journey.json waypoint) | rntl (a component test) | unit (a trust-core test) | none (a gap to backfill). Maintained by scripts/qa/action-coverage.mjs — it appends new-in-code actions + flags stale ones, never rewrites a proof by hand.",
   "actions": [
     {
-      "id": "components/AboutRow#pressable-56",
+      "id": "components/AboutRow#pressable-onpress",
       "label": "Pressable (dynamic label)",
       "where": "src/components/AboutRow.tsx:56",
       "proof": {
@@ -11,7 +11,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/AccountPills#pressable-38",
+      "id": "components/AccountPills#pressable-onchange",
       "label": "Pressable (dynamic label)",
       "where": "src/components/AccountPills.tsx:38",
       "proof": {
@@ -20,7 +20,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/CategoryGrid#pressable-32",
+      "id": "components/CategoryGrid#pressable-onselect",
       "label": "Pressable (dynamic label)",
       "where": "src/components/CategoryGrid.tsx:32",
       "proof": {
@@ -38,7 +38,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Credits#pressable-66",
+      "id": "components/Credits#pressable-linking.openurl",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Credits.tsx:66",
       "proof": {
@@ -85,7 +85,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Keypad#pressable-21",
+      "id": "components/Keypad#pressable-onpress",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Keypad.tsx:21",
       "proof": {
@@ -94,7 +94,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/LanguageSetting#pressable-95",
+      "id": "components/LanguageSetting#pressable-setopen",
       "label": "Pressable (dynamic label)",
       "where": "src/components/LanguageSetting.tsx:95",
       "proof": {
@@ -112,7 +112,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/LanguageSetting#pressable-114",
+      "id": "components/LanguageSetting#pressable-languagesetting-1",
       "label": "Pressable (dynamic label)",
       "where": "src/components/LanguageSetting.tsx:114",
       "proof": {
@@ -130,7 +130,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/LanguageSetting#pressable-135",
+      "id": "components/LanguageSetting#pressable-choose",
       "label": "Pressable (dynamic label)",
       "where": "src/components/LanguageSetting.tsx:135",
       "proof": {
@@ -139,7 +139,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/MoreFromJA#pressable-58",
+      "id": "components/MoreFromJA#pressable-linking.openurl",
       "label": "Pressable (dynamic label)",
       "where": "src/components/MoreFromJA.tsx:58",
       "proof": {
@@ -148,7 +148,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/PeriodHeader#pressable-29",
+      "id": "components/PeriodHeader#pressable-onprev",
       "label": "Pressable (dynamic label)",
       "where": "src/components/PeriodHeader.tsx:29",
       "proof": {
@@ -157,7 +157,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/PeriodHeader#pressable-36",
+      "id": "components/PeriodHeader#pressable-onresettotoday",
       "label": "Pressable (dynamic label)",
       "where": "src/components/PeriodHeader.tsx:36",
       "proof": {
@@ -166,7 +166,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/PeriodHeader#pressable-39",
+      "id": "components/PeriodHeader#pressable-onnext",
       "label": "Pressable (dynamic label)",
       "where": "src/components/PeriodHeader.tsx:39",
       "proof": {
@@ -175,7 +175,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/PeriodSwitcher#pressable-26",
+      "id": "components/PeriodSwitcher#pressable-onchange",
       "label": "Pressable (dynamic label)",
       "where": "src/components/PeriodSwitcher.tsx:26",
       "proof": {
@@ -247,7 +247,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/TopBar#pressable-38",
+      "id": "components/TopBar#pressable-onpress",
       "label": "Pressable (dynamic label)",
       "where": "src/components/TopBar.tsx:38",
       "proof": {
@@ -256,7 +256,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/TransactionList#pressable-157",
+      "id": "components/TransactionList#pressable-onpressrow",
       "label": "Pressable (dynamic label)",
       "where": "src/components/TransactionList.tsx:157",
       "proof": {
@@ -271,7 +271,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/AccountsScreen#pressable-90",
@@ -280,12 +281,13 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
-      "id": "screens/AccountsScreen#button-225",
+      "id": "screens/AccountsScreen#button-handlesave",
       "label": "Button (dynamic label)",
-      "where": "src/screens/AccountsScreen.tsx:225",
+      "where": "src/screens/AccountsScreen.tsx:233",
       "proof": {
         "kind": "none"
       },
@@ -328,7 +330,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/CategoriesScreen#pressable-88",
@@ -337,7 +340,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/CategoriesScreen#pressable-113",
@@ -346,7 +350,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/CategoriesScreen#pressable-232",
@@ -355,19 +360,20 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
-      "id": "screens/CategoriesScreen#button-263",
+      "id": "screens/CategoriesScreen#button-handlesave",
       "label": "Button (dynamic label)",
-      "where": "src/screens/CategoriesScreen.tsx:263",
+      "where": "src/screens/CategoriesScreen.tsx:271",
       "proof": {
         "kind": "none"
       },
       "note": "Button · onPress · dynamic/child-text label"
     },
     {
-      "id": "screens/HomeScreen#pressable-212",
+      "id": "screens/HomeScreen#pressable-navigation.navigate",
       "label": "Pressable (dynamic label)",
       "where": "src/screens/HomeScreen.tsx:212",
       "proof": {
@@ -376,7 +382,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "screens/HomeScreen#pressable-229",
+      "id": "screens/HomeScreen#pressable-navigation.navigate-2",
       "label": "Pressable (dynamic label)",
       "where": "src/screens/HomeScreen.tsx:229",
       "proof": {
@@ -391,7 +397,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/SettingsScreen#pressable-208",
@@ -400,7 +407,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "components/Dialogs#common.closemenu",
@@ -412,7 +420,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Dialogs#pressable-116",
+      "id": "components/Dialogs#pressable-e.stoppropagation",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Dialogs.tsx:116",
       "proof": {
@@ -421,7 +429,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/Dialogs#pressable-123",
+      "id": "components/Dialogs#pressable-choose",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Dialogs.tsx:123",
       "proof": {
@@ -448,7 +456,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Dialogs#pressable-218",
+      "id": "components/Dialogs#pressable-e.stoppropagation-2",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Dialogs.tsx:218",
       "proof": {
@@ -457,7 +465,7 @@
       "note": "Pressable · onPress · dynamic/child-text label"
     },
     {
-      "id": "components/Dialogs#textinput-223",
+      "id": "components/Dialogs#textinput-submit",
       "label": "TextInput (dynamic label)",
       "where": "src/components/Dialogs.tsx:223",
       "proof": {
@@ -475,7 +483,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Dialogs#pressable-246",
+      "id": "components/Dialogs#pressable-submit",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Dialogs.tsx:246",
       "proof": {
@@ -493,7 +501,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Dialogs#pressable-317",
+      "id": "components/Dialogs#pressable-e.stoppropagation-3",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Dialogs.tsx:317",
       "proof": {
@@ -511,7 +519,7 @@
       "note": "Pressable · onPress"
     },
     {
-      "id": "components/Dialogs#pressable-331",
+      "id": "components/Dialogs#pressable-confirm",
       "label": "Pressable (dynamic label)",
       "where": "src/components/Dialogs.tsx:331",
       "proof": {
@@ -526,7 +534,8 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/AddTransactionSheet#pressable-206",
@@ -535,12 +544,113 @@
       "proof": {
         "kind": "none"
       },
-      "note": "Pressable · onPress · dynamic/child-text label"
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
     },
     {
       "id": "screens/AddTransactionSheet#pressable-282",
       "label": "Pressable (dynamic label)",
       "where": "src/screens/AddTransactionSheet.tsx:282",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label",
+      "stale": true
+    },
+    {
+      "id": "screens/AccountsScreen#pressable-openedit",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/AccountsScreen.tsx:72",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/AccountsScreen#pressable-async",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/AccountsScreen.tsx:91",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/AddTransactionSheet#pressable-setaccountsheetopen",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/AddTransactionSheet.tsx:179",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/AddTransactionSheet#pressable-setaccountid",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/AddTransactionSheet.tsx:208",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/AddTransactionSheet#pressable-handlesave",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/AddTransactionSheet.tsx:284",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/CategoriesScreen#pressable-settab",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/CategoriesScreen.tsx:66",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/CategoriesScreen#pressable-openedit",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/CategoriesScreen.tsx:89",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/CategoriesScreen#pressable-async",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/CategoriesScreen.tsx:114",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/CategoriesScreen#pressable-seticon",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/CategoriesScreen.tsx:240",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/SettingsScreen#pressable-onpress",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/SettingsScreen.tsx:156",
+      "proof": {
+        "kind": "none"
+      },
+      "note": "Pressable · onPress · dynamic/child-text label"
+    },
+    {
+      "id": "screens/SettingsScreen#pressable-onselect",
+      "label": "Pressable (dynamic label)",
+      "where": "src/screens/SettingsScreen.tsx:216",
       "proof": {
         "kind": "none"
       },
